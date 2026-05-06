@@ -1,6 +1,6 @@
 ### Main function
 Main function is called as soon as the program starts.
-```c
+```java
 int main() {
 }
 ```
@@ -8,7 +8,7 @@ int main() {
 
 ### Variables
 Variables can be declared with `type name = value;`. Variables are statically typed. They can also be declared without a value. Variables can be declared outside a function too, which makes them accessible from all functions.
-```c
+```java
 string name = "Alan";
 
 int main() {
@@ -22,7 +22,7 @@ int main() {
 Expressions must be surrounded by parentheses.
 You can use `&&`, `||` and `!` operators.
 If the expression is false, the `else`/`else if` block will be executed if present.
-```c
+```java
 import bot;
 int main() {
     string foo = "bar"
@@ -39,19 +39,19 @@ int main() {
 Arrays can be declared with `type name[size]`.
 
 By default, all elements in the array are initialized and will have their default value, for example if it's an array of integers, their values will be 0, or empty strings for string arrays.
-```c
+```java
 int numbers[8];
 ```
 
 To access, or set an element in an array, use the square brackets.
 
-```c
+```java
 numbers[0] = 5;
 bot.chat(numbers[0]);
 ```
 <hr />
 
-### Strcuts
+### Structs
 Structs are a datatype that can store multiple values. They are defined using `struct` keyword.
 Properties of the record are defined in the parentheses. Properties are read-only.
 
@@ -61,11 +61,11 @@ struct Location(int x, int y, int z);
 ```
 
 To create an instance of a struct, declare it like a regular variable.
-```c
+```java
 Location location;
 ```
 To access a property of a record, use the dot operator.
-```c
+```java
 int x = location.x;
 int z = location.z
 ```
@@ -74,7 +74,7 @@ int z = location.z
 ### Importing modules
 You can import modules using the `import` keyword. To see all the modules available by default, please read this: [Standard Modules](https://github.com/alantr7/cbs-lang/wiki/Standard-Modules)
 
-```c
+```java
 import bot;
 
 int main() {
