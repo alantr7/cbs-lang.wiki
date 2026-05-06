@@ -72,7 +72,7 @@ int z = location.z
 <hr />
 
 ### Importing modules
-You can import modules using the `import` keyword. To see all the modules available by default, please read this: [Standard Modules](https://github.com/alantr7/cbs-lang/wiki/Standard-Modules)
+You can import modules using the `import` keyword. To see all the modules available by default, please read this: [Standard Modules](https://github.com/alantr7/codebots/wiki/Standard-Modules)
 
 ```java
 import bot;
