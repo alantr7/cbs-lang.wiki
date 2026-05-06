@@ -51,7 +51,7 @@ bot.chat(numbers[0]);
 ```
 <hr />
 
-### Structs
+### Structs (Work in progress)
 Structs are a datatype that can store multiple values. They are defined using `struct` keyword.
 Properties of the record are defined in the parentheses. Properties are read-only.
 
